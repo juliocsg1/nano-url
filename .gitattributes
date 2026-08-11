@@ -9,3 +9,8 @@
 /.github export-ignore
 CHANGELOG.md export-ignore
 .styleci.yml export-ignore
+
+# Pagina de boas-vindas padrao do Laravel — nao e codigo do projeto.
+# Sem isso o GitHub classifica o repositorio inteiro como "Blade",
+# porque esse unico arquivo tem mais bytes que todo o PHP escrito aqui.
+resources/views/welcome.blade.php linguist-vendored
