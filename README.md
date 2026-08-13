@@ -79,6 +79,16 @@ php artisan serve
 
 A aplicação sobe em `http://localhost:8000`.
 
+### Testes
+
+```bash
+php artisan test
+```
+
+São 7 testes de feature cobrindo o fluxo inteiro: encurtamento, validação de URL
+inválida e ausente, redirecionamento, contagem de cliques, 404 para código inexistente
+e unicidade dos códigos gerados.
+
 Para usar MySQL em vez de SQLite, ajuste no `.env`:
 
 ```env
